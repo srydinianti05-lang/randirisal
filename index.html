@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Undangan Walimatul Khitan - Premium & Minimalis</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['Playfair Display', 'Georgia', 'serif'],
+                        sans: ['Plus Jakarta Sans', 'Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Google Fonts untuk Tipografi Premium -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+
+    <!-- Vue.js CDN untuk Logika Reaktif -->
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+
+    <style>
+        /* Animasi Halus ala Framer Motion menggunakan CSS murni */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(24px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        @keyframes pulseScroll {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(10px); }
+        }
+
+        .animate-fade-in-up {
+            animation: fadeInUp 1.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+        .animate-fade-in {
+            animation: fadeIn 1.5s ease forwards;
+        }
+        .animate-scroll {
+            animation: pulseScroll 2s infinite ease-in-out;
+        }
+        
+        /* Smooth Scrollbar */
+        ::-webkit-scrollbar {
+            width: 5px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #F7F4EB;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #A3947C;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body class="bg-[#FDFBF7] text-[#3A3834] font-sans antialiased selection:bg-[#D4AF37] selection:text-white">
+
+    <div id="app">
+        <!-- HERO SECTION -->
+        <section class="relative h-screen flex flex-col items-center justify-center text-center px-4 overflow-hidden">
+            <!-- Ornamen Latar Belakang Minimalis -->
+            <div class="absolute inset-0 bg-[radial-gradient(#E8E2D5_1px,transparent_1px)] [background-size:32px_32px] opacity-40"></div>
+            
+            <p class="text-lg md:text-xl font-serif text-[#8A7B60] tracking-widest mb-6 animate-fade-in" style="animation-delay: 0.2s; opacity: 0;">
+                بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ
+            </p>
+
+            <h1 class="text-4xl md:text-6xl font-extralight tracking-[0.2em] text-[#2C2A27] mb-4 font-serif animate-fade-in-up" style="animation-delay: 0.5s; opacity: 0;">
+                WALIMATUL KHITAN
+            </h1>
+
+            <p class="text-xs md:text-sm uppercase tracking-[0.3em] text-[#A3947C] italic animate-fade-in" style="animation-delay: 0.9s; opacity: 0;">
+                Dengan memohon Ridho Allah Subhanahu wa Ta'ala
+            </p>
+            
+            <!-- Arrow Down Indicator -->
+            <div class="absolute bottom-10 text-[#A3947C] text-sm tracking-widest font-light animate-scroll">
+                SCROLL DOWN
+            </div>
+        </section>
+
+        <hr class="border-[#E8E2D5] max-w-xs mx-auto" />
+
+        <!-- BODY TEXT SECTION -->
+        <section class="py-24 px-6 max-w-2xl mx-auto text-center">
+            <p class="text-sm md:text-base leading-relaxed text-[#6E6A62] mb-12 font-light">
+                Kami mengundang Bapak/Ibu/Saudara/i sekalian untuk menghadiri acara khitanan putra tercinta kami:
+            </p>
+
+            <div class="my-12">
+                <p class="text-xs uppercase tracking-[0.2em] text-[#A3947C] mb-2">Putra Tercinta</p>
+                <h2 class="text-3xl md:text-4xl font-serif text-[#2C2A27] font-medium tracking-wide">
+                    [RANDI SAPUTRA DAN ABU RISAL BAKRI]
+                </h2>
+                <p class="text-sm italic text-[#8A7B60] mt-3 font-light">
+                    Putra dari Bpk. [BAKRI] & Ibu [SINAR]
+                </p>
+            </div>
+        </section>
+
+        <!-- DETAIL ACARA & COUNTDOWN -->
+        <section class="py-20 bg-[#F7F4EB] px-6">
+            <div class="max-w-4xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+                
+                <!-- Detail Informasi -->
+                <div class="space-y-8 border-b md:border-b-0 md:border-r border-[#E8E2D5] pb-8 md:pb-0 md:pr-12">
+                    <h3 class="text-2xl font-serif text-[#2C2A27] tracking-wide mb-6">Waktu & Tempat</h3>
+                    
+                    <div class="flex items-start space-x-4">
+                        <span class="text-xl">📅</span>
+                        <div>
+                            <p class="text-xs uppercase tracking-wider text-[#A3947C]">Hari, Tanggal</p>
+                            <p class="text-base text-[#3A3834] font-medium">[SENIN, 13 JULI 2026]</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start space-x-4">
+                        <span class="text-xl">⏰</span>
+                        <div>
+                            <p class="text-xs uppercase tracking-wider text-[#A3947C]">Waktu</p>
+                            <p class="text-base text-[#3A3834] font-medium">[Pukul 09.00 - selesai]</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start space-x-4">
+                        <span class="text-xl">📍</span>
+                        <div>
+                            <p class="text-xs uppercase tracking-wider text-[#A3947C]">Tempat</p>
+                            <p class="text-base text-[#3A3834] font-medium leading-relaxed">[KULANGA DESA BULO-BULO KEC.ARUNGKEKE KAB.JENEPONTO]</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Countdown Grid -->
+                <div class="text-center">
+                    <p class="text-xs uppercase tracking-[0.2em] text-[#8A7B60] mb-6 font-medium">Menuju Hari Bahagia</p>
+                    <div class="grid grid-cols-4 gap-4 max-w-sm mx-auto">
+                        <div class="bg-white p-4 rounded-lg shadow-sm border border-[#EBE7DC]">
+                            <span class="block text-2xl md:text-3xl font-light text-[#2C2A27]">{{ timeLeft.days }}</span>
+                            <span class="text-[10px] uppercase tracking-widest text-[#A3947C]">Hari</span>
+                        </div>
+                        <div class="bg-white p-4 rounded-lg shadow-sm border border-[#EBE7DC]">
+                            <span class="block text-2xl md:text-3xl font-light text-[#2C2A27]">{{ timeLeft.hours }}</span>
+                            <span class="text-[10px] uppercase tracking-widest text-[#A3947C]">Jam</span>
+                        </div>
+                        <div class="bg-white p-4 rounded-lg shadow-sm border border-[#EBE7DC]">
+                            <span class="block text-2xl md:text-3xl font-light text-[#2C2A27]">{{ timeLeft.minutes }}</span>
+                            <span class="text-[10px] uppercase tracking-widest text-[#A3947C]">Menit</span>
+                        </div>
+                        <div class="bg-white p-4 rounded-lg shadow-sm border border-[#EBE7DC]">
+                            <span class="block text-2xl md:text-3xl font-light text-[#2C2A27]">{{ timeLeft.seconds }}</span>
+                            <span class="text-[10px] uppercase tracking-widest text-[#A3947C]">Detik</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- PENUTUP -->
+        <section class="py-24 px-6 text-center max-w-2xl mx-auto">
+            <p class="text-sm md:text-base leading-relaxed text-[#6E6A62] mb-12 font-light">
+                Merupakan suatu kebahagiaan bagi kami sekeluarga, apabila Bapak/Ibu saudara(i) berkenan hadir untuk memberikan doa keselamatan
+                kepada putra kami.
+            </p>
+            <p class="text-base font-serif text-[#2C2A27] tracking-wide mb-16">
+                Wassalamu'alaikum Warahmatullahi Wabarakatuh.
+            </p>
+            
+            <div>
+                <p class="text-xs uppercase tracking-[0.2em] text-[#A3947C] mb-2">Turut Mengundang</p>
+                <p class="text-lg font-serif text-[#2C2A27] font-medium">
+                    Keluarga Besar Bapak [bakri] & Ibu [sinar]
+
+                        Bharada reza pahlefi ramadhani
+                </p>
+            </div>
+        </section>
+
+        <!-- WISHLIST & UCAPAN (AUTOMATIC BEAUTIFIER) -->
+        <section class="py-20 bg-[#F7F4EB] px-6 border-t border-[#E8E2D5]">
+            <div class="max-w-2xl mx-auto">
+                <h3 class="text-2xl font-serif text-center text-[#2C2A27] tracking-wide mb-2">Doa & Ucapan</h3>
+                <p class="text-xs text-center text-[#8A7B60] mb-8 italic">Setiap untaian kata Anda akan kami selaraskan dengan doa yang puitis.</p>
+                
+                <!-- Form -->
+                <form @submit.prevent="handleSubmitWish" class="space-y-4 bg-white p-6 rounded-xl border border-[#EBE7DC] shadow-sm mb-12">
+                    <div>
+                        <input 
+                            type="text" 
+                            placeholder="Nama Anda" 
+                            v-model="inputName"
+                            required
+                            class="w-full bg-[#FDFBF7] border border-[#E8E2D5] rounded-md px-4 py-2.5 text-sm focus:outline-none focus:border-[#D4AF37] transition-colors"
+                        />
+                    </div>
+                    <div>
+                        <textarea 
+                            rows="3" 
+                            placeholder="Tulis ucapan hangat Anda di sini..." 
+                            v-model="inputText"
+                            required
+                            class="w-full bg-[#FDFBF7] border border-[#E8E2D5] rounded-md px-4 py-2.5 text-sm focus:outline-none focus:border-[#D4AF37] transition-colors resize-none"
+                        ></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-[#3A3834] text-white py-2.5 rounded-md text-sm uppercase tracking-widest hover:bg-[#2C2A27] transition-colors">
+                        Kirim Ucapan
+                    </button>
+                </form>
+
+                <!-- Wishlist Display -->
+                <div class="space-y-4 max-h-[400px] overflow-y-auto pr-2">
+                    <div 
+                        v-for="(wish, index) in wishes" 
+                        :key="index"
+                        class="bg-white p-5 rounded-lg border border-[#EBE7DC] transition-all duration-500"
+                    >
+                        <h4 class="text-xs font-bold uppercase tracking-wider text-[#2C2A27] mb-1">{{ wish.name }}</h4>
+                        <p class="text-sm italic text-[#6E6A62] font-light leading-relaxed">"{{ wish.text }}"</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </div>
+
+    <!-- LOGIKA JAVASCRIPT (VUE JS) -->
+    <script>
+        const { createApp, ref, onMounted } = Vue;
+
+        createApp({
+            setup() {
+                // Atur tanggal target khitanan di sini (Format: YYYY-MM-DD)
+                const TARGET_DATE = new Date("2026-07-13T08:00:00").getTime();
+                
+                const timeLeft = ref({ days:0 , hours:0 , minutes: 0, seconds: 0 });
+                const inputName = ref("");
+                const inputText = ref("");
+                const wishes = ref([
+                    { 
+                        name: "Sultan & Keluarga", 
+                        text: "Selamat atas khitanan ananda tercinta. Semoga menjadi anak yang sholeh, berbakti kepada kedua orang tua, dan menjadi penyejuk hati keluarga dunia akhirat." 
+                    }
+                ]);
+
+                // Fungsi Hitung Mundur (Countdown)
+                const startCountdown = () => {
+                    setInterval(() => {
+                        const now = new Date().getTime();
+                        const difference = TARGET_DATE - now;
+
+                        if (difference < 0) {
+                            timeLeft.value = { days: 0, hours: 0, minutes: 0, seconds: 0 };
+                        } else {
+                            timeLeft.value = {
+                                days: Math.floor(difference / (1000 * 60 * 60 * 24)),
+                                hours: Math.floor((difference % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60)),
+                                minutes: Math.floor((difference % (1000 * 60 * 60)) / (1000 * 60)),
+                                seconds: Math.floor((difference % (1000 * 60)) / 1000)
+                            };
+                        }
+                    }, 1000);
+                };
+
+                // AI-Style Text Beautifier (Memperindah Ucapan Otomatis)
+                const beautifyText = (text) => {
+                    const puitisReplacements = [
+                        { keywords: ["selamat", "congrats", "moga"], replacement: "Turut bersyukur dan melangitkan bahagia atas momen penuh limpahan berkah ini." },
+                        { keywords: ["sholeh", "soleh", "anak"], replacement: "Semoga jalannya senantiasa diterangi cahaya kebaikan, tumbuh tangguh, dan menjadi penyejuk hati orang tua." },
+                        { keywords: ["lancar", "sukses", "aman"], replacement: "Semoga setiap rangkaian momentum suci ini didekap oleh kelancaran dan ketenteraman dari-Nya." }
+                    ];
+                    
+                    let beautifulText = text;
+                    puitisReplacements.forEach(item => {
+                        item.keywords.forEach(keyword => {
+                            if (text.toLowerCase().includes(keyword) && !text.includes("diterangi cahaya") && !text.includes("limpahan berkah")) {
+                                beautifulText += ` ${item.replacement}`;
+                            }
+                        });
+                    });
+                    return beautifulText;
+                };
+
+                // Handle Submit Ucapan
+                const handleSubmitWish = () => {
+                    if (!inputName.value || !inputText.value) return;
+
+                    const enhancedText = beautifyText(inputText.value);
+                    
+                    // Masukkan ke urutan paling atas
+                    wishes.value.unshift({
+                        name: inputName.value,
+                        text: enhancedText
+                    });
+
+                    // Reset form
+                    inputName.value = "";
+                    inputText.value = "";
+                };
+
+                onMounted(() => {
+                    startCountdown();
+                });
+
+                return {
+                    timeLeft,
+                    inputName,
+                    inputText,
+                    wishes,
+                    handleSubmitWish
+                };
+            }
+        }).mount('#app');
+    </script>
+</body>
+</html>
